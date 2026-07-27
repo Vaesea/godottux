@@ -29,6 +29,12 @@ The worldmaps are like PepperTux-Haxe's worldmaps, which means they're more RPG-
 - Plant (Default version would wake up even when Small Tux is detected, but you'd be able to change options in it to make it like the actual Plant enemy)
 - Toad
 - Just polish basically everything even more
+- Snowman
+- Short Fuse
+- Kamikaze Snowball
+- Leafshot
+- Crystallo
+- Ice Crusher
 
 ## Release 1.5 (V1.5.0) TODOs
 - Use onready variables instead of calling the nodes with $
@@ -40,19 +46,6 @@ The worldmaps are like PepperTux-Haxe's worldmaps, which means they're more RPG-
 - Ghost Flame
 - Heavy Coins / Falling Coins
 - Make it easy for people to go past the limitations of 0.3.2 (powerups in bricks)
-
-## Release 2 (V2.0.0) TODOS
-- Snowman
-- Coin Rain
-- Coin Explode
-- Short Fuse
-- Kamikaze Snowball
-- Leafshot
-- Crystallo
-- Ice Crusher
-- BSOD (Enemy, not causing a BSOD on Windows)
-- Laptop
-- Bag
 
 ## What this doesn't recreate / use
 - Levels (Except Welcome To Antarctica)
