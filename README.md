@@ -8,7 +8,7 @@ A SuperTux 0.5.1 remake in Godot, but in a way that makes it easy to make SuperT
 The worldmaps are like PepperTux-Haxe's worldmaps, which means they're more RPG-like, but since this is Godot, you should easily be able to make worldmaps similar to SuperTux.
 
 ## Beta 2 TODOs
-- Polish things enough to make it more like 0.3.3+ versions of SuperTux
+- Polish things enough to make it more like 0.3.4+ versions of SuperTux
 - Polish the code
 - Fix TODOs in the code if it affects gameplay or level making
 - Improve certain enemies (like Igel, Mr Tree and more)
