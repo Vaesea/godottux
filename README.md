@@ -15,8 +15,7 @@ The worldmaps are like PepperTux-Haxe's worldmaps, which means they're more RPG-
 - End Sequence "Stop Tux" thing that pauses everything
 - Fish
 - 0.3.3+ Mr Bomb
-- Snowjumpy
-- Woodjumpy (i think that's the 0.7 name for it, i mean the forest jumpy from versions like 0.4 or 0.5)
+- Badguys being able to use different sprites based on variables
 
 ## Release 1 (V1.0.0) TODOs
 - Fix more TODOs
